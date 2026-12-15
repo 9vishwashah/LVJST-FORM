@@ -425,6 +425,14 @@ body {
     background: #b45309;
 }
 
+/* Past event + brochure, shown below the registration form */
+.post-form-extras {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
 .sidebar-heading {
     font-size: 0.7rem;
     letter-spacing: 0.2em;
