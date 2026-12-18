@@ -1,2 +1,6 @@
 # Local Netlify folder
 .netlify
+
+# Internal documents and local tooling
+LVJST Stall Conversation Script (English).pdf
+.claude/
