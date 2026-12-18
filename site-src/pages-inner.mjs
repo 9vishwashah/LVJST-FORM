@@ -79,7 +79,7 @@ const about = page({
     </div>
   </div>
   <div class="grid grid-3 reveal">
-    <div class="block block--maroon" style="padding:24px"><div class="display" style="font-size:30px">Preserve</div><p class="muted-on" style="margin:8px 0 0;font-size:15px">Temples, monuments and manuscripts</p></div>
+    <div class="block block--blue" style="padding:24px"><div class="display" style="font-size:30px">Preserve</div><p class="muted-on" style="margin:8px 0 0;font-size:15px">Temples, monuments and manuscripts</p></div>
     <div class="block block--terracotta" style="padding:24px"><div class="display" style="font-size:30px">Revive</div><p class="muted-on" style="margin:8px 0 0;font-size:15px">Knowledge, arts and cultural wisdom</p></div>
     <div class="block block--tea" style="padding:24px"><div class="display" style="font-size:30px">Transmit</div><p class="muted-on" style="margin:8px 0 0;font-size:15px">To future generations and the world</p></div>
   </div>
@@ -110,14 +110,14 @@ const about = page({
     ['sprout', 'Sustainable development', 'Integrating heritage preservation with sustainability, innovation and national development goals.'],
     ['grad', 'Youth and cultural leadership', 'Engaging and empowering youth through value-based education and leadership development.'],
     ['file', 'Transparency and good governance', 'Clear financial practice and accountability in planning, execution and reporting.'],
-  ].map(([i, t, d], n) => `<div class="block ${['block--surface', 'block--sand'][n % 2]} feature reveal" style="padding:24px"><span class="icon-tile" style="background:var(--gold-soft);color:var(--maroon)">${icon(i)}</span><h3>${t}</h3><p>${d}</p></div>`).join('')}
+  ].map(([i, t, d], n) => `<div class="block ${['block--surface', 'block--sand'][n % 2]} feature reveal" style="padding:24px"><span class="icon-tile" style="background:var(--gold-soft);color:var(--blue)">${icon(i)}</span><h3>${t}</h3><p>${d}</p></div>`).join('')}
   </div>
 </div></section>
 
 <section class="section" style="padding-top:0"><div class="wrap">
   <div class="sec-head reveal"><div><span class="eyebrow">Key initiatives</span><h2 class="display h-sec">How LVJST works</h2></div></div>
   <div class="grid grid-3">
-    <a class="block block--maroon card-link reveal" href="/initiatives/tangible-heritage/"><span class="chip chip--glass">01</span><h3 class="display h-card" style="margin:16px 0 8px">Protection of Ancient Cultural Heritage</h3><p class="muted-on">Exploration, survey, documentation and Jirnodhar of heritage sites.</p><span class="arrow-badge" style="margin-top:auto">${icon('arrowUR')}</span></a>
+    <a class="block block--blue card-link reveal" href="/initiatives/tangible-heritage/"><span class="chip chip--glass">01</span><h3 class="display h-card" style="margin:16px 0 8px">Protection of Ancient Cultural Heritage</h3><p class="muted-on">Exploration, survey, documentation and Jirnodhar of heritage sites.</p><span class="arrow-badge" style="margin-top:auto">${icon('arrowUR')}</span></a>
     <a class="block block--tea card-link reveal" href="/initiatives/manuscripts/"><span class="chip chip--glass">02</span><h3 class="display h-card" style="margin:16px 0 8px">Shrutodhar</h3><p class="muted-on">Conserving, digitising and sharing manuscript knowledge.</p><span class="arrow-badge" style="margin-top:auto">${icon('arrowUR')}</span></a>
     <a class="block block--gold card-link reveal" href="/initiatives/intangible-heritage/"><span class="chip" style="background:rgb(29 29 27 / .1)">03</span><h3 class="display h-card" style="margin:16px 0 8px">Preservation of Indian History &amp; Glory</h3><p>Rushabhayan, shibirs, publications and awareness campaigns.</p><span class="arrow-badge" style="margin-top:auto">${icon('arrowUR')}</span></a>
   </div>
@@ -146,7 +146,7 @@ const tangible = page({
   body: `
 <section class="section" style="padding-top:0"><div class="wrap">
   <div class="stats">
-    <div class="stat block--maroon reveal"><div class="v num">1000+</div><p>temples and heritage sites surveyed</p></div>
+    <div class="stat block--blue reveal"><div class="v num">1000+</div><p>temples and heritage sites surveyed</p></div>
     <div class="stat block--gold reveal"><div class="v num">27,000+</div><p>temple survey target, commemorating the 500th Salgiri of Rushabhdev Dada at Shatrunjay Tirth</p></div>
     <div class="stat block--sand reveal"><div class="v num">50+</div><p>questions answered for every site</p></div>
     <div class="stat block--tea reveal"><div class="v num">500–700</div><p>year-old temples restored in Mewar, Rajasthan</p></div>
@@ -195,7 +195,7 @@ const tangible = page({
       <p class="muted">Shri Labdhisuri Gyan Mandir in Vapi had been incorrectly recorded in public records, which cost it its cultural recognition. Through research, documentation and official correction, its authentic heritage status was restored, a reminder of how much accuracy and public awareness matter in preservation.</p>
       <div class="rounded-img" style="margin-top:18px;max-width:320px">${img('/assets/img/brochure/vapi-gyan-mandir.jpg', 'Shri Labdhisuri Gyan Mandir, Vapi')}</div>
     </div>
-    <div class="block block--maroon reveal">
+    <div class="block block--blue reveal">
       <span class="eyebrow" style="color:var(--gold)">Exploration &amp; excavation</span>
       <h3 class="display h-card" style="margin-bottom:12px">Where we have worked</h3>
       <p class="muted-on">LVJST has identified and explored many historically significant Jain heritage sites, where hidden structures and artefacts have been documented.</p>
@@ -255,7 +255,7 @@ const manuscripts = page({
 <section class="section" style="padding-top:0"><div class="wrap">
   <div class="stats">
     <div class="stat block--tea reveal"><div class="v num">10 lakh+</div><p>manuscript pages digitised</p></div>
-    <div class="stat block--maroon reveal"><div class="v num">1,111</div><p>rare manuscripts dedicated, with the Research Corner digital portal</p></div>
+    <div class="stat block--blue reveal"><div class="v num">1,111</div><p>rare manuscripts dedicated, with the Research Corner digital portal</p></div>
     <div class="stat block--gold reveal"><div class="v num">1,100+</div><p>granths released at Rushabhayan 2.0, including rare handwritten manuscripts</p></div>
     <div class="stat block--sand reveal"><div class="v num">12+</div><p>rural schools supported through educational uplift</p></div>
   </div>
@@ -265,7 +265,7 @@ const manuscripts = page({
   <div class="grid grid-3">
     <div class="block block--surface feature reveal"><span class="icon-tile" style="background:var(--tea-soft);color:var(--tea)">${icon('scroll')}</span><h3>Conservation of manuscripts</h3>
       <ul class="ticks" style="margin-top:14px"><li>${icon('check')}<span>Digitisation of 10,00,000+ manuscript pages</span></li><li>${icon('check')}<span>Scientific and chemical conservation of deteriorated manuscripts</span></li><li>${icon('check')}<span>Structured online manuscript databases</span></li><li>${icon('check')}<span>e-libraries for wider access</span></li><li>${icon('check')}<span>Sustainable Green Libraries</span></li></ul></div>
-    <div class="block block--surface feature reveal"><span class="icon-tile" style="background:var(--gold-soft);color:var(--maroon)">${icon('users')}</span><h3>Knowledge outreach</h3>
+    <div class="block block--surface feature reveal"><span class="icon-tile" style="background:var(--gold-soft);color:var(--blue)">${icon('users')}</span><h3>Knowledge outreach</h3>
       <ul class="ticks" style="margin-top:14px"><li>${icon('check')}<span>Manuscript and rare-book exhibitions</span></li><li>${icon('check')}<span>Support to Pandit scholars</span></li><li>${icon('check')}<span>Academic collaborations and Jain Chairs at universities</span></li><li>${icon('check')}<span>National and international book festivals</span></li><li>${icon('check')}<span>Rare shrut made available to pandits and scholars through <strong>Labdhi Swadhyay</strong></span></li></ul></div>
     <div class="block block--surface feature reveal"><span class="icon-tile" style="background:var(--sand);color:var(--terracotta)">${icon('globe')}</span><h3>Wisdom made digital</h3>
       <ul class="ticks" style="margin-top:14px"><li>${icon('check')}<span>Seminars at reputed institutions, including Nalanda University</span></li><li>${icon('check')}<span>Online Jainayan courses</span></li><li>${icon('check')}<span>Devanagari and Pandulipi (manuscript) learning programmes</span></li><li>${icon('check')}<span>Research publications and the Vikram Krupa magazine</span></li><li>${icon('check')}<span>Podcasts and a digital knowledge series</span></li></ul></div>
@@ -303,7 +303,7 @@ const rushabhayan = page({
     actions: `<a class="btn btn--ink" href="${SITE.rushabhayan}" target="_blank" rel="noopener">Visit rushabhayan.org ${icon('arrowUR')}</a><a class="btn btn--line" href="#editions">The three editions</a>`,
   },
   body: `
-<section class="section block--maroon" style="border-radius:clamp(28px,4vw,48px);margin:0 clamp(8px,1.4vw,20px);position:relative;overflow:hidden"><div class="wrap">
+<section class="section block--blue" style="border-radius:clamp(28px,4vw,48px);margin:0 clamp(8px,1.4vw,20px);position:relative;overflow:hidden"><div class="wrap">
   <div class="sec-head reveal"><div><span class="eyebrow" style="color:var(--gold)">The six vidyas</span><h2 class="display h-sec">What Raja Rushabh taught</h2><p class="lead" style="color:rgb(244 238 228 / .82)">Tradition holds that Raja Rushabh taught Asi, Masi, Krishi, Vidya, Vanijya and Shilpa, and 72 arts and 64 arts. He is described with respect in the Shrimad Bhagavat as well, and tradition says that after his son Bharat our country came to be called Bharat. This is the shared heritage of all of India.</p></div></div>
   <div class="vidyas reveal">
     ${[['असि', 'Asi', 'Arms & defence', 'sword'], ['मसि', 'Masi', 'Writing & accounting', 'pen'], ['कृषि', 'Krishi', 'Agriculture', 'sprout'], ['विद्या', 'Vidya', 'Learning & education', 'grad'], ['वाणिज्य', 'Vanijya', 'Trade & commerce', 'coins'], ['शिल्प', 'Shilpa', 'Crafts & creative skill', 'palette']].map(([d, n, m, i]) => `<div class="vidya">${icon(i)}<span class="deva" lang="sa">${d}</span><strong>${n}</strong><span>${m}</span></div>`).join('')}
@@ -371,7 +371,7 @@ const intangible = page({
   body: `
 <section class="section" style="padding-top:0"><div class="wrap">
   <div class="grid grid-3">
-    <a class="block block--maroon card-link reveal span-2" href="/initiatives/rushabhayan/"><span class="chip chip--glass">Flagship</span><h2 class="display h-sec" style="margin:16px 0 10px">Raja Rushabh and the six vidyas</h2><p class="muted-on" style="max-width:52ch">Asi, Masi, Krishi, Vidya, Vanijya and Shilpa, and the 72 and 64 arts, revived through Rushabhayan with students, artists, researchers and young entrepreneurs.</p><span class="arrow-badge" style="margin-top:auto">${icon('arrowUR')}</span>${motif.lotus}</a>
+    <a class="block block--blue card-link reveal span-2" href="/initiatives/rushabhayan/"><span class="chip chip--glass">Flagship</span><h2 class="display h-sec" style="margin:16px 0 10px">Raja Rushabh and the six vidyas</h2><p class="muted-on" style="max-width:52ch">Asi, Masi, Krishi, Vidya, Vanijya and Shilpa, and the 72 and 64 arts, revived through Rushabhayan with students, artists, researchers and young entrepreneurs.</p><span class="arrow-badge" style="margin-top:auto">${icon('arrowUR')}</span>${motif.lotus}</a>
     <a class="block block--gold card-link reveal" href="/initiatives/brahmi-script/"><span class="chip" style="background:rgb(29 29 27 / .1)">Scripts</span><h3 class="display h-card" style="margin:16px 0 10px">Brahmi script</h3><p class="brahmi" style="font-size:36px;margin:0 0 8px" lang="sa-Brah">𑀪𑀸𑀭𑀢</p><p>Workshops and name-writing in the script of the Ashokan inscriptions.</p><span class="arrow-badge" style="margin-top:auto">${icon('arrowUR')}</span></a>
   </div>
 </div></section>
@@ -396,7 +396,7 @@ const intangible = page({
 <section class="section block--sand" style="border-radius:clamp(28px,4vw,48px);margin:0 clamp(8px,1.4vw,20px)"><div class="wrap">
   <div class="sec-head reveal"><div><span class="eyebrow">Areas of revival</span><h2 class="display h-sec">What we keep alive</h2></div></div>
   <div class="grid grid-4">
-    ${[['book', 'Traditional knowledge', 'Civilisational wisdom carried in texts, teachers and practice.'], ['palette', 'Arts and crafts', 'The 72 and 64 arts, and traditional skills presented for today.'], ['pen', 'Languages and scripts', 'Devanagari, Pandulipi and Brahmi learning programmes.'], ['grad', 'Cultural education', 'Introductory booklets on Raja Rushabhdev for pathshalas and value education.']].map(([i, t, d]) => `<div class="block block--surface feature reveal" style="padding:24px"><span class="icon-tile" style="background:var(--gold-soft);color:var(--maroon)">${icon(i)}</span><h3>${t}</h3><p>${d}</p></div>`).join('')}
+    ${[['book', 'Traditional knowledge', 'Civilisational wisdom carried in texts, teachers and practice.'], ['palette', 'Arts and crafts', 'The 72 and 64 arts, and traditional skills presented for today.'], ['pen', 'Languages and scripts', 'Devanagari, Pandulipi and Brahmi learning programmes.'], ['grad', 'Cultural education', 'Introductory booklets on Raja Rushabhdev for pathshalas and value education.']].map(([i, t, d]) => `<div class="block block--surface feature reveal" style="padding:24px"><span class="icon-tile" style="background:var(--gold-soft);color:var(--blue)">${icon(i)}</span><h3>${t}</h3><p>${d}</p></div>`).join('')}
   </div>
 </div></section>`,
 });
@@ -414,7 +414,7 @@ const brahmi = page({
   },
   body: `
 <section class="section" style="padding-top:0"><div class="wrap">
-  <div class="block block--maroon reveal" style="text-align:center;padding:clamp(40px,7vw,96px) 24px">
+  <div class="block block--blue reveal" style="text-align:center;padding:clamp(40px,7vw,96px) 24px">
     <p class="brahmi" style="font-size:clamp(64px,12vw,160px);line-height:1;margin:0;color:var(--gold)" lang="sa-Brah">𑀋𑀱𑀪 𑀪𑀸𑀭𑀢</p>
     <p class="muted-on" style="margin:18px 0 0">“Ṛṣabha” and “Bhārata”, written in Brahmi</p>
     ${motif.kalash}
@@ -437,7 +437,7 @@ const brahmi = page({
   </div>
   <div class="block block--sand reveal">
     <span class="eyebrow">Brahmi letters</span>
-    <div class="brahmi" style="font-size:40px;line-height:1.6;color:var(--maroon);word-break:break-all" lang="sa-Brah">${Array.from({ length: 40 }, (_, i) => String.fromCodePoint(0x11005 + i)).join(' ')}</div>
+    <div class="brahmi" style="font-size:40px;line-height:1.6;color:var(--blue);word-break:break-all" lang="sa-Brah">${Array.from({ length: 40 }, (_, i) => String.fromCodePoint(0x11005 + i)).join(' ')}</div>
     <p class="meta" style="margin-top:14px">Shown with the Noto Sans Brahmi typeface.</p>
     <a class="btn btn--ink" style="margin-top:16px" href="/contact/?topic=brahmi">Host a Brahmi workshop ${icon('arrow', 'arrow')}</a>
   </div>
@@ -460,7 +460,7 @@ const initiatives = page({
 <section class="section" style="padding-top:0"><div class="wrap">
   <div class="grid grid-3">
     ${[
-    ['/initiatives/tangible-heritage/', 'block--maroon', 'Tangible Heritage', 'Discovery, 50+ question surveys, digitisation and restoration. 1000+ sites surveyed.', motif.shikhara],
+    ['/initiatives/tangible-heritage/', 'block--blue', 'Tangible Heritage', 'Discovery, 50+ question surveys, digitisation and restoration. 1000+ sites surveyed.', motif.shikhara],
     ['/initiatives/manuscripts/', 'block--tea', 'Manuscripts & Research Corner', 'Shrutodhar: 10 lakh+ pages digitised and 1,111 rare manuscripts dedicated.', motif.kalash],
     ['/initiatives/rushabhayan/', 'block--gold', 'Rushabhayan', 'The flagship on Raja Rushabh, the six vidyas and the 72 and 64 arts.', motif.lotus],
     ['/initiatives/intangible-heritage/', 'block--sand', 'Intangible Heritage', 'Shibirs, global outreach, value education and awareness campaigns.', ''],
@@ -501,7 +501,7 @@ const publications = page({
         <li>${icon('book')}<span>An introductory booklet on Raja Rushabhdev for pathshalas and value-education programmes</span></li>
       </ul>
     </div>
-    <div class="block block--maroon reveal">
+    <div class="block block--blue reveal">
       <span class="eyebrow" style="color:var(--gold)">Research compendia</span>
       <h2 class="display h-card" style="margin-bottom:14px">Rushabhayan shodh-granth</h2>
       <p class="muted-on">Rushabhayan 1.0 released a research compendium of 90+ scholarly papers from researchers across the globe, documenting Lord Rushabhdev’s lasting influence on Indian philosophical thought. Rushabhayan 2.0 saw the release of more than 1,100 granths.</p>
@@ -523,7 +523,7 @@ const publications = page({
 <section class="section" style="padding-top:0"><div class="wrap">
   <div class="sec-head reveal"><div><span class="eyebrow">Digital platforms</span><h2 class="display h-sec">Watch and listen</h2></div></div>
   <div class="grid grid-3">
-    <a class="contact-card reveal" href="${SITE.social.youtube}" target="_blank" rel="noopener"><span class="icon-tile" style="background:var(--maroon);color:var(--seashell)">${icon('youtube')}</span><span><strong>LVJST on YouTube</strong><span>The Trust’s work, events and cultural programmes</span></span></a>
+    <a class="contact-card reveal" href="${SITE.social.youtube}" target="_blank" rel="noopener"><span class="icon-tile" style="background:var(--blue);color:var(--seashell)">${icon('youtube')}</span><span><strong>LVJST on YouTube</strong><span>The Trust’s work, events and cultural programmes</span></span></a>
     <a class="contact-card reveal" href="https://www.youtube.com/@VikramKrupa" target="_blank" rel="noopener"><span class="icon-tile" style="background:var(--gold);color:var(--ink)">${icon('youtube')}</span><span><strong>Vikram Krupa</strong><span>Discourses on Jain philosophy and cultural wisdom</span></span></a>
     <a class="contact-card reveal" href="https://www.youtube.com/@SandhyaBhakti" target="_blank" rel="noopener"><span class="icon-tile" style="background:var(--tea);color:var(--seashell)">${icon('youtube')}</span><span><strong>Sandhya Bhakti</strong><span>Jain prayers, bhajans and sacred recitations</span></span></a>
   </div>
@@ -611,13 +611,13 @@ const involved = page({
 <section class="section" style="padding-top:0"><div class="wrap">
   <div class="grid grid-3">
     ${[
-    ['map', 'block--maroon', 'Heritage site contributors', 'Tell us about an old temple, stepwell, inscription or manuscript collection near you.', '/initiatives/tangible-heritage/#share-a-site', 'Share a site'],
+    ['map', 'block--blue', 'Heritage site contributors', 'Tell us about an old temple, stepwell, inscription or manuscript collection near you.', '/initiatives/tangible-heritage/#share-a-site', 'Share a site'],
     ['users', 'block--gold', 'Volunteers', 'Join field surveys, documentation, exhibitions and events. Register as an LVJST member.', '/register', 'Register'],
     ['search', 'block--tea', 'Researchers', 'Survey data, manuscripts and the Research Corner, research papers for Rushabhayan, and monographs.', '/contact/?topic=research', 'Collaborate'],
     ['building', 'block--sand', 'Universities', 'Research collaborations, MoUs, seminars and student participation in Rushabhayan.', '#partner', 'Explore an MoU'],
     ['handshake', 'block--terracotta', 'CSR partners', 'Partner on the survey or conservation of a site, manuscript digitisation or cultural programmes.', '#partner', 'Partner with us'],
     ['heart', 'block--surface', 'Donors & cultural organisations', 'Support conservation and education, or bring an exhibition or Rushabhayan programme to your community.', '#partner', 'Get in touch'],
-  ].map(([i, c, t, d, h, b]) => `<div class="block ${c} reveal" style="display:flex;flex-direction:column;min-height:300px"><span class="icon-tile" style="background:rgb(255 255 255 / .16)">${icon(i)}</span><h2 class="display h-card" style="margin-bottom:10px">${t}</h2><p style="opacity:.86">${d}</p><a class="btn ${/maroon|tea|terracotta/.test(c) ? 'btn--light' : 'btn--ink'} btn--sm" style="margin-top:auto;align-self:flex-start" href="${h}">${b}</a></div>`).join('')}
+  ].map(([i, c, t, d, h, b]) => `<div class="block ${c} reveal" style="display:flex;flex-direction:column;min-height:300px"><span class="icon-tile" style="background:rgb(255 255 255 / .16)">${icon(i)}</span><h2 class="display h-card" style="margin-bottom:10px">${t}</h2><p style="opacity:.86">${d}</p><a class="btn ${/blue|tea|terracotta/.test(c) ? 'btn--light' : 'btn--ink'} btn--sm" style="margin-top:auto;align-self:flex-start" href="${h}">${b}</a></div>`).join('')}
   </div>
 </div></section>
 
@@ -657,7 +657,7 @@ const contact = page({
   body: `
 <section class="section" style="padding-top:0"><div class="wrap split split--top">
   <div class="grid reveal">
-    <a class="contact-card" href="mailto:${SITE.email}"><span class="icon-tile" style="background:var(--maroon);color:var(--seashell)">${icon('mail')}</span><span><strong>Email</strong><span>${SITE.email}</span></span></a>
+    <a class="contact-card" href="mailto:${SITE.email}"><span class="icon-tile" style="background:var(--blue);color:var(--seashell)">${icon('mail')}</span><span><strong>Email</strong><span>${SITE.email}</span></span></a>
     ${SITE.phones.map((p, i) => `<a class="contact-card" href="tel:${p.tel}"><span class="icon-tile" style="background:${['var(--gold)', 'var(--tea)', 'var(--sand)'][i]};color:${i === 1 ? 'var(--seashell)' : 'var(--ink)'}">${icon('phone')}</span><span><strong>${p.name}</strong><span>${p.show}</span></span></a>`).join('')}
     <a class="contact-card" href="${SITE.social.instagram}" target="_blank" rel="noopener"><span class="icon-tile" style="background:var(--sunken)">${icon('instagram')}</span><span><strong>Instagram</strong><span>@lvjst_org</span></span></a>
   </div>

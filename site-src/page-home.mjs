@@ -29,7 +29,7 @@ export default {
     </div>
     <div class="hero-mosaic" aria-label="Photographs of LVJST’s work">
       <figure>${img('/assets/img/brochure/temple-survey.jpg', 'LVJST team surveying an ancient stone temple', { eager: true })}<figcaption>Temple survey</figcaption></figure>
-      <div class="block block--maroon"><div class="big num">1000+</div><p style="margin:10px 0 0">temples and heritage sites surveyed</p></div>
+      <div class="block block--blue"><div class="big num">1000+</div><p style="margin:10px 0 0">temples and heritage sites surveyed</p></div>
       <figure>${img('/assets/img/survey/vadodara-02.jpg', 'Carved Jina image within a stone arch', { eager: true })}<figcaption>Vadodara field survey</figcaption></figure>
       <figure>${img('/assets/img/brochure/manuscript-exhibition.jpg', 'Manuscripts on display at an LVJST exhibition')}<figcaption>Manuscripts</figcaption></figure>
       <div class="block block--gold"><div class="big num">10 lakh+</div><p style="margin:10px 0 0">manuscript pages digitised</p></div>
@@ -87,7 +87,7 @@ export default {
       <p class="lead" style="max-width:44ch">Heritage is tangible, in temples, monuments and manuscripts, and intangible, in knowledge, arts, scripts and values. LVJST works on both.</p>
     </div>
     <div class="grid grid-2">
-      <a class="block block--maroon card-link reveal" href="/initiatives/tangible-heritage/" style="min-height:420px">
+      <a class="block block--blue card-link reveal" href="/initiatives/tangible-heritage/" style="min-height:420px">
         <span class="chip chip--glass">Pillar 01 · Tangible heritage</span>
         <h3 class="display h-sec" style="margin:18px 0 14px">Temples, monuments and manuscripts</h3>
         <p class="muted-on" style="max-width:46ch">Discovering forgotten and neglected sites, surveying them in detail, archiving them digitally and supporting their restoration with experts.</p>
@@ -120,7 +120,7 @@ export default {
       <li class="step reveal"><div class="step-media">${img('/assets/img/brochure/tajpuri-after.jpg', 'Restored temple at Tajpuri, Gujarat')}</div><div class="step-body"><span class="step-num">04</span><h3>Restoration</h3><p>Conservation and restoration carried out with the right experts.</p></div></li>
     </ol>
     <div class="stats" style="margin-top:16px">
-      <div class="stat block--maroon reveal"><div class="v num">1000+</div><p>temples and heritage sites surveyed</p></div>
+      <div class="stat block--blue reveal"><div class="v num">1000+</div><p>temples and heritage sites surveyed</p></div>
       <div class="stat block--gold reveal"><div class="v num">27,000+</div><p>temples: our commemorative survey target for the 500th Salgiri of Rushabhdev Dada at Shatrunjay Tirth</p></div>
       <div class="stat block--sand reveal"><div class="v num">50+</div><p>questions in every site survey</p></div>
       <div class="stat block--tea reveal"><div class="v num">500–700</div><p>year-old temples restored through Jirnodhar in Mewar, Rajasthan</p></div>
@@ -128,7 +128,7 @@ export default {
   </div>
 </section>
 
-<section class="section block--maroon" style="border-radius:clamp(28px,4vw,48px);margin:0 clamp(8px,1.4vw,20px);position:relative;overflow:hidden">
+<section class="section block--blue" style="border-radius:clamp(28px,4vw,48px);margin:0 clamp(8px,1.4vw,20px);position:relative;overflow:hidden">
   <div class="wrap">
     <div class="split split--top">
       <div class="reveal">
@@ -173,7 +173,7 @@ export default {
       <a class="block block--surface card-link reveal" href="/initiatives/brahmi-script/">
         <span class="eyebrow">Brahmi script</span>
         <h3 class="display h-sec" style="margin-bottom:14px">Rediscovering the roots of Indian scripts</h3>
-        <p class="brahmi" style="font-size:44px;color:var(--maroon);margin:4px 0 14px" lang="sa-Brah">𑀋𑀱𑀪 · 𑀪𑀸𑀭𑀢</p>
+        <p class="brahmi" style="font-size:44px;color:var(--blue);margin:4px 0 14px" lang="sa-Brah">𑀋𑀱𑀪 · 𑀪𑀸𑀭𑀢</p>
         <p class="muted">Brahmi is known to us through the inscriptions of Emperor Ashoka, about 2,300 years ago, and many later Indian scripts developed from its family. Visitors can have their name written in Brahmi.</p>
         <span style="margin-top:auto;padding-top:20px;display:flex;justify-content:space-between;align-items:center"><strong>Learn about Brahmi</strong><span class="arrow-badge">${icon('arrowUR')}</span></span>
       </a>
