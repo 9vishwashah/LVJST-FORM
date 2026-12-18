@@ -7,16 +7,6 @@
   publish = "."
 
 [[redirects]]
-  from = "/register/*"
-  to = "/register/:splat"
-  status = 200
-
-[[redirects]]
-  from = "/register"
-  to = "/register/index.html"
-  status = 200
-
-[[redirects]]
   from = "/research/admin"
   to = "/research/admin.html"
   status = 200
@@ -26,7 +16,8 @@
   to = "/research/index.html"
   status = 200
 
+# Any address without its own page (/register, /linktree, typos) loads the main page. Keep this last.
 [[redirects]]
-  from = "/research/*"
-  to = "/research/:splat"
+  from = "/*"
+  to = "/index.html"
   status = 200
